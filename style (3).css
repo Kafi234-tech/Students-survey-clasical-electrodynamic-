@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+.container { padding: 20px; width: 90%; }
+
+h1 { font-size: 2.2rem; margin-bottom: 5px; }
+.subtitle { font-size: 1.1rem; color: #666; margin-bottom: 25px; }
+
+.click-btn {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 15px auto;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+#submitBtn {
+    padding: 12px 40px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#submitBtn:disabled { background: #ccc; }
+
+/* সাকসেস বক্স ডিজাইন ও এনিমেশন */
+.success-box {
+    position: fixed;
+    top: -250px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 25px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+    border-radius: 12px;
+    transition: top 0.8s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    width: 300px;
+    z-index: 100;
+}
+
+.show-box { top: 40px; }
+
+.footer-credit {
+    display: block;
+    text-align: right;
+    font-size: 0.8rem;
+    color: #888;
+    margin-top: 15px;
+}
