@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Survey 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+    <div id="page1" class="container">
+        <h1><i><b>Classical Electrodynamics (3rd year)</b></i></h1>
+        <p class="subtitle">Student Survey 2026</p>
+        <button onclick="showPage2()" class="click-btn">Click here🖐️</button>
+    </div>
+
+    <div id="page2" class="container" style="display: none;">
+        <form id="surveyForm">
+            <input type="text" id="name" placeholder="Name" required>
+            <input type="text" id="college" placeholder="College" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="tel" id="phone" placeholder="Phone number" required>
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+    </div>
+
+    <div id="successBox" class="success-box">
+        <p>Thank you for your valuable response🤍</p>
+        <small class="footer-credit"><i>Designed By Kafi...</i></small>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
